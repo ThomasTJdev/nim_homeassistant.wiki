@@ -17,6 +17,9 @@ Usernames:
 - nimhagate
 - nimhawss
 
+If you are going to use Owntracks, you can already now add another user for this. The password for this user **should not** be the same as the ones above. Call the user `owuser`. See the section below to Owntracks.
+
+
 **Navigate to the Mosquitto folder**
 
 ```
@@ -92,6 +95,11 @@ sudo systemctl enable mosquitto
 sudo systemctl daemon-reload
 sudo systemctl start mosquitto
 ```
+
+
+## Owntracks
+You need to open your firewall and/or forward you routers port to allow outside connections. This is required, if you are going to use Owntrack.
+
 
 ## Extra (not relevant)
 
