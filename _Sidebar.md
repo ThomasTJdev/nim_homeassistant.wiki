@@ -8,6 +8,7 @@
 * Modules
   * [Cron jobs](https://github.com/ThomasTJdev/nim_homeassistant/wiki/Cron-jobs)
   * [Google Maps](https://github.com/ThomasTJdev/nim_homeassistant/wiki/Google-Maps)
+  * [Mail](https://github.com/ThomasTJdev/nim_homeassistant/wiki/Mail)
   * [Owntracks](https://github.com/ThomasTJdev/nim_homeassistant/wiki/Owntracks)
   * [Pushbullet](https://github.com/ThomasTJdev/nim_homeassistant/wiki/Pushbullet)
   * [RSS feed](https://github.com/ThomasTJdev/nim_homeassistant/wiki/RSS-feed)
