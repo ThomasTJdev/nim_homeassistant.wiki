@@ -1,7 +1,7 @@
 You can view a MJPEG stream from the dashboard. NimHA cannot setup this stream for you, but there's a tutorial below.
 
 # Show stream on the dashboard
-Goto to Video->MJPEG stream page and add the url to your stream.
+Goto to MJPEG stream page and add the url to your stream.
 
 
 # How to manually setup a MJPEG stream
