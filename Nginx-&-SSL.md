@@ -104,6 +104,19 @@ A MQTT broker is essential for running NimHA. Currently NimHA uses Mosquitto.
 
 **MISSING NGINX CONFIG - HELP WANTED**
 
+## Load config
+You need to load your newly modified config file, if Nginx is already up and running.
+
+**Check you config file**
+```
+sudo nginx -t
+```
+This commands should tell you, that there's no **errors**. If there's any error, fix them before continuing.
+
+**Load the new config**
+```
+sudo nginx -s reload
+```
 
 
 # SSL
