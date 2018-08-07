@@ -6,4 +6,5 @@
   * [MQTT broker](https://github.com/ThomasTJdev/nim_homeassistant/wiki/MQTT-broker)
   * [Nginx & SSL](https://github.com/ThomasTJdev/nim_homeassistant/wiki/Nginx-&-SSL)
 * Modules
+  * [Pushbullet](https://github.com/ThomasTJdev/nim_homeassistant/wiki/Pushbullet)
   * [Xiaomi](https://github.com/ThomasTJdev/nim_homeassistant/wiki/Xiaomi)
