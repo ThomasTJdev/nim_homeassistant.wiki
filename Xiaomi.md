@@ -18,7 +18,8 @@ All you Xiaomi devices are connected to a gateway. It is through this gateway, w
 # Write to a device
 To write to a device, we need to exchange a key with the gateway based on ever-changing token. We are currently using a Python script to generate the key from token.
 
-But before we can generate the key, you need to gather you gateway API. Follow this guide [Domotics](https://www.domoticz.com/wiki/Xiaomi_Gateway_(Aqara)#Adding_the_Xiaomi_Gateway_to_Domoticz) or the bullets below. Remember to write the key down.
+## Gateway password
+But before we can generate the key, you need to gather you gateway password. Follow this guide [Domotics](https://www.domoticz.com/wiki/Xiaomi_Gateway_(Aqara)#Adding_the_Xiaomi_Gateway_to_Domoticz) or the bullets below. Remember to write the key down.
 
 1) Install the Xiaomi app
 2) Set the region to Mainland China under Settings->Locale
@@ -29,7 +30,7 @@ But before we can generate the key, you need to gather you gateway API. Follow t
 7) Click About
 8) Tap on the version repeatedly until a new menu appear
 9) Click on Wireless communication protocol
-10) Enable the this and write down you api code and press Ok
+10) Enable the this and write down you password and press Ok
 
 
 # Discover devices
