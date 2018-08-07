@@ -10,6 +10,7 @@
   * [Cron jobs](https://github.com/ThomasTJdev/nim_homeassistant/wiki/Cron-jobs)
   * [Google Maps](https://github.com/ThomasTJdev/nim_homeassistant/wiki/Google-Maps)
   * [Mail](https://github.com/ThomasTJdev/nim_homeassistant/wiki/Mail)
+  * [MJPEG stream](https://github.com/ThomasTJdev/nim_homeassistant/wiki/MJPEG-stream)
   * [Owntracks](https://github.com/ThomasTJdev/nim_homeassistant/wiki/Owntracks)
   * [Pushbullet](https://github.com/ThomasTJdev/nim_homeassistant/wiki/Pushbullet)
   * [RSS feed](https://github.com/ThomasTJdev/nim_homeassistant/wiki/RSS-feed)
