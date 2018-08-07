@@ -19,6 +19,14 @@ The requirements below are used within NimHA until they can be replaced with pur
 - [pycrypto](https://github.com/dlitz/pycrypto) (*encrypting token for Xiaomi*)
 
 
+## External access requirements
+If you are going to expose NimHA to the internet, you should setup a reverse proxy, e.g. Nginx ([see the NimHA tutorial](https://github.com/ThomasTJdev/nim_homeassistant/wiki/Nginx-&-SSL)).
+
+To allow access to users on the internet, you have to forward the ports and maybe open them in your firewall.
+* Webserver HTTP: When using HTTP open port 80
+* Webserver HTTPS: When using HTTPS open port 443
+* MQTT: When using the [settings from NimHA tutorial](https://github.com/ThomasTJdev/nim_homeassistant/wiki/MQTT-broker) open port 8883
+
 
 # Install Nim
 The official instructions can be found here [https://nim-lang.org/install.html](https://nim-lang.org/install.html)
