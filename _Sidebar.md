@@ -6,6 +6,7 @@
   * [MQTT broker](https://github.com/ThomasTJdev/nim_homeassistant/wiki/MQTT-broker)
   * [Nginx & SSL](https://github.com/ThomasTJdev/nim_homeassistant/wiki/Nginx-&-SSL)
 * Modules
+  * [Cron jobs](https://github.com/ThomasTJdev/nim_homeassistant/wiki/Cron-jobs)
   * [Pushbullet](https://github.com/ThomasTJdev/nim_homeassistant/wiki/Pushbullet)
   * [RSS feed](https://github.com/ThomasTJdev/nim_homeassistant/wiki/RSS-feed)
   * [SSL watch](https://github.com/ThomasTJdev/nim_homeassistant/wiki/SSL-certificates-watch)
