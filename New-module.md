@@ -1,6 +1,6 @@
 PR's and new modules are welcome!
 
-The current structure is manually done. In the future modules will be loaded with a macro.
+The current structure is done by hand. In the future modules will be loaded with a macro.
 
 # Structure
 A module can consist of 4 things:
