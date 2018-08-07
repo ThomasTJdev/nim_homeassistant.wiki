@@ -53,6 +53,8 @@ nimble install websocket
 # Install Third party packages
 Adjust the commands to your package manager.
 
+*Please see the wiki page about [NimHA Wiki - Mosquitto](https://github.com/ThomasTJdev/nim_homeassistant/wiki/MQTT-broker)*
+
 ```
 sudo pacman -S curl
 sudo pacman -S mosquitto
