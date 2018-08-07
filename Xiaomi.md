@@ -16,7 +16,7 @@ You can interact with the Xiaomi devices in 3 ways:
 All you Xiaomi devices are connected to a gateway. It is through this gateway, we are communicating with each of the devices. Each devices is identified by with SID. Before NimHA can use the Xiaomi devices, you need to setup the gateway and the devices with your Xiaomi app.
 
 # Write to a device
-To write to a device, we need to exchange a key with the gateway based on ever-changing token. We are currently using a Python script to generate the key from token.
+To write to a device, we need to exchange a encrypted key with the gateway based on a ever-changing token. We are currently using a Python script to generate the encrypted key from the token.
 
 ## Gateway password
 But before we can generate the key, you need to gather you gateway password. Follow this guide [Domotics](https://www.domoticz.com/wiki/Xiaomi_Gateway_(Aqara)#Adding_the_Xiaomi_Gateway_to_Domoticz) or the bullets below. Remember to write the key down.
