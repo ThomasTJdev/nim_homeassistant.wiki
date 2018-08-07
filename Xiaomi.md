@@ -9,11 +9,11 @@ Xiaomi IOT devices are supported. The following devices has been thoroughly test
 
 # Working with Xiaomi
 You can interact with the Xiaomi devices in 3 ways:
-1) **Read** - Asking for their status, e.g. is the door open (door sensor)
+1) **Read** - Asking for a status, e.g. is the door open (door sensor)
 2) **Report** - Awaiting an action, e.g. when the door opens, it sends a notification (door sensor)
 3) **Write** - Send a message to the device (only some devices accepted this), e.g. play a sound (gateway)
 
-All you Xiaomi devices are connected to a gateway. It is through this gateway, we are communicating with each of the devices. Each devices is identified by with SID. Before NimHA can use the Xiaomi devices, you need to setup the gateway and the devices with your Xiaomi app.
+All you Xiaomi devices are connected to a gateway. It is through this gateway, we are communicating with each of the devices. Each devices is identified with a SID. Before NimHA can use the Xiaomi devices, you need to setup the gateway and the devices with your Xiaomi app.
 
 # Write to a device
 To write to a device, we need to exchange a encrypted key with the gateway based on a ever-changing token. We are currently using a Python script to generate the encrypted key from the token.
@@ -76,7 +76,38 @@ Insert `ringtone` in the "Value name". Insert the ringtone number in "Value data
 
 To adjust the volume, append a comma and the volume number. Using ringtone 8 and volume level 4: `8,4`
 
-To create an action to stop the sound (good idea!), insert `10000` in the "Value data".
+To create an action to stop the sound, insert `10000` in the "Value data".
+
+The following sounds are available:
+
+Alarms:
+- 0 - Police car 1
+- 1 - Police car 2
+- 2 - Accident
+- 3 - Countdown
+- 4 - Ghost
+- 5 - Sniper rifle
+- 6 - Battle
+- 7 - Air raid
+- 8 - Bark
+
+Doorbells
+- 10 - Doorbell
+- 11 - Knock at a door
+- 12 - Amuse
+- 13 - Alarm clock
+
+Alarm clock
+- 20 - MiMix
+- 21 - Enthusiastic
+- 22 - GuitarClassic
+- 23 - IceWorldPiano
+- 24 - LeisureTime
+- 25 - ChildHood
+- 26 - MorningStream
+- 27 - MusicBox
+- 28 - Orange
+- 29 - Thinker
 
 ## Color (gateway)
 Insert `rgb` in the "Value name". Insert the preferred color code in "Value data". For a red light insert: `4294914304`
