@@ -1,5 +1,5 @@
 * [Home](https://github.com/ThomasTJdev/nim_homeassistant/wiki)
 * [Install NimHA](https://github.com/ThomasTJdev/nim_homeassistant/wiki/Install-NimHA)
-** [Autorun on boot](https://github.com/ThomasTJdev/nim_homeassistant/wiki/Autorun-on-boot)
-** [MQTT broker](https://github.com/ThomasTJdev/nim_homeassistant/wiki/MQTT-broker)
-** [Nginx & SSL](https://github.com/ThomasTJdev/nim_homeassistant/wiki/Nginx-&-SSL)
+  * [Autorun on boot](https://github.com/ThomasTJdev/nim_homeassistant/wiki/Autorun-on-boot)
+  * [MQTT broker](https://github.com/ThomasTJdev/nim_homeassistant/wiki/MQTT-broker)
+  * [Nginx & SSL](https://github.com/ThomasTJdev/nim_homeassistant/wiki/Nginx-&-SSL)
