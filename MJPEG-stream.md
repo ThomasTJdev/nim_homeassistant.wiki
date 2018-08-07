@@ -4,8 +4,8 @@ You can view a MJPEG stream from the dashboard. NimHA cannot setup this stream f
 Goto to Video->MJPEG stream page and add the url to your stream.
 
 
-# Tutorial
-This example will use a Raspberry Pi 3.
+# How to manually setup a MJPEG stream
+This tutorial has to be done manually on a device. This example will use a Raspberry Pi 3.
 
 ## Requirements
 1) You need to have a USB camera plugged into your RPi. This could be a [Sony PS3](https://www.ebay.com/itm/Sony-PS3-Genuine-Official-Motion-Eye-USB-Camera-Playstation-3-Camera/322016289377?hash=item4af9aaa261:g:RiAAAOSwp0ZaxqtX).
