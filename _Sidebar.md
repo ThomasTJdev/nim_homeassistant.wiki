@@ -6,6 +6,7 @@
   * [MQTT broker](https://github.com/ThomasTJdev/nim_homeassistant/wiki/MQTT-broker)
   * [Nginx & SSL](https://github.com/ThomasTJdev/nim_homeassistant/wiki/Nginx-&-SSL)
 * Modules
+  * [Alarm system](https://github.com/ThomasTJdev/nim_homeassistant/wiki/Alarm-system)
   * [Cron jobs](https://github.com/ThomasTJdev/nim_homeassistant/wiki/Cron-jobs)
   * [Google Maps](https://github.com/ThomasTJdev/nim_homeassistant/wiki/Google-Maps)
   * [Mail](https://github.com/ThomasTJdev/nim_homeassistant/wiki/Mail)
