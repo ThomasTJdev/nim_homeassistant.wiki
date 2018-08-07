@@ -1,4 +1,4 @@
-NimHA is developed in [Nim-lang](https://nim-lang.org/). Nim is a systems and applications programming language. Statically typed and compiled and it provides unparalleled performance.
+NimHA is developed with [Nim-lang](https://nim-lang.org/). Nim is a systems and applications programming language. Statically typed and compiled and it provides unparalleled performance.
 
 # Requirements
 
