@@ -7,3 +7,7 @@ You can add pictures such as png and jpg.
 
 You can add moviestreams such as mjpeg.
 
+# How to create a stream
+
+Visit these pages for help:
+- [Wiki - MJPEG stream](https://github.com/ThomasTJdev/nim_homeassistant/wiki/MJPEG-stream)
