@@ -8,9 +8,9 @@
 * Modules
   * [Alarm system](https://github.com/ThomasTJdev/nim_homeassistant/wiki/Alarm-system)
   * [Cron jobs](https://github.com/ThomasTJdev/nim_homeassistant/wiki/Cron-jobs)
+  * [Filestream](https://github.com/ThomasTJdev/nim_homeassistant/wiki/Filestream)
   * [Google Maps](https://github.com/ThomasTJdev/nim_homeassistant/wiki/Google-Maps)
   * [Mail](https://github.com/ThomasTJdev/nim_homeassistant/wiki/Mail)
-  * [MJPEG stream](https://github.com/ThomasTJdev/nim_homeassistant/wiki/MJPEG-stream)
   * [MQTT](https://github.com/ThomasTJdev/nim_homeassistant/wiki/MQTT)
   * [Owntracks](https://github.com/ThomasTJdev/nim_homeassistant/wiki/Owntracks)
   * [Pushbullet](https://github.com/ThomasTJdev/nim_homeassistant/wiki/Pushbullet)
