@@ -17,5 +17,8 @@
   * [RSS feed](https://github.com/ThomasTJdev/nim_homeassistant/wiki/RSS-feed)
   * [SSL watch](https://github.com/ThomasTJdev/nim_homeassistant/wiki/SSL-certificates-watch)
   * [Xiaomi](https://github.com/ThomasTJdev/nim_homeassistant/wiki/Xiaomi)
+* Tutorials
+  * [Setup MJPEG stream](https://github.com/ThomasTJdev/nim_homeassistant/wiki/MJPEG-stream)
+  * [Setup image stream](https://github.com/ThomasTJdev/nim_homeassistant/wiki/Setup-image-stream)
 * Development
   * [New module](https://github.com/ThomasTJdev/nim_homeassistant/wiki/New-module)
