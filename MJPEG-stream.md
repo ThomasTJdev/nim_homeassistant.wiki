@@ -12,7 +12,8 @@ This tutorial has to be done manually on a device. This example will use a Raspb
 
 2) You need `ffmpeg` to create the stream:
 
-
+## Install ffmpeg
+*On most systems you can install it directly with your package manager*
 #### Update sources.list
 Open sources:
 ```
