@@ -20,5 +20,6 @@
 * Tutorials
   * [Setup MJPEG stream](https://github.com/ThomasTJdev/nim_homeassistant/wiki/MJPEG-stream)
   * [Setup image stream](https://github.com/ThomasTJdev/nim_homeassistant/wiki/Setup-image-stream)
+  * [Setup webserver image stream](https://github.com/ThomasTJdev/nim_homeassistant/wiki/Setup-webserver-image-stream)
 * Development
   * [New module](https://github.com/ThomasTJdev/nim_homeassistant/wiki/New-module)
