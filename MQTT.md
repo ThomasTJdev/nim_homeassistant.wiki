@@ -25,6 +25,7 @@ import streams
 
 
 var ffserver: Process
+var ffmpeg: Process
 var ffserverActive = false
 
 proc mqttParser(payload: string) {.async.} =
@@ -37,11 +38,14 @@ proc mqttParser(payload: string) {.async.} =
   of "startstream":
     if not ffserverActive:
       ffserverActive = true
-      ffserver = startProcess("ffserver -f /etc/ffserver.conf & ffmpeg -r 15 -s 640x480 -f video4linux2 -i /dev/video0 http://127.0.0.1:9090/feed1.ffm", options = {poEvalCommand})
+      ffserver = startProcess("ffserver -f /etc/ffserver.conf", options = {poEvalCommand})
+      ffmpeg = startProcess("ffmpeg -r 15 -s 640x480 -f video4linux2 -i /dev/video0 http://127.0.0.1:9090/feed1.ffm", options = {poEvalCommand})
   
   of "stopstream":
     kill(ffserver)
+    kill(ffmpeg)
     discard execCmd("pkill ffserver")
+    discard execCmd("pkill ffmpeg")
     ffserverActive = false
 
   else:
