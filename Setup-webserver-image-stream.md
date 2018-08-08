@@ -11,14 +11,14 @@ routes:
   get "/":
     resp("Nothing here")
 
-  get "/stairs":
+  get "/stairs/@key":
     if @"key" != "secret":
       resp("")
     
     discard execCmd("fswebcam -d /dev/video0 private/stairs.jpeg")
     sendFile("private/stairs.jpeg")
 
-  get "/hallway":
+  get "/hallway/@key":
     if @"key" != "secret":
       resp("")
     
