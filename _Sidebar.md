@@ -14,6 +14,7 @@
   * [MQTT](https://github.com/ThomasTJdev/nim_homeassistant/wiki/MQTT)
   * [Owntracks](https://github.com/ThomasTJdev/nim_homeassistant/wiki/Owntracks)
   * [Pushbullet](https://github.com/ThomasTJdev/nim_homeassistant/wiki/Pushbullet)
+  * [Raspberry Pi](https://github.com/ThomasTJdev/nim_homeassistant/wiki/Raspberry-Pi)
   * [RSS feed](https://github.com/ThomasTJdev/nim_homeassistant/wiki/RSS-feed)
   * [SSL watch](https://github.com/ThomasTJdev/nim_homeassistant/wiki/SSL-certificates-watch)
   * [Xiaomi](https://github.com/ThomasTJdev/nim_homeassistant/wiki/Xiaomi)
