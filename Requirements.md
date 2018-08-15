@@ -2,11 +2,11 @@ The following requirements needs to be installed before you install NimHA.
 
 ## Nim requirements
 - nim >= 0.18.1
-- (nim) bcrypt >= 0.2.1
-- (nim) jester >= 0.4.0
-- (nim) multicast >= 0.1.1
-- (nim) recaptcha >= 1.0.2
-- (nim) websocket >= 0.3.1
+- (nimble) bcrypt >= 0.2.1
+- (nimble) jester >= 0.4.0
+- (nimble) multicast >= 0.1.1
+- (nimble) recaptcha >= 1.0.2
+- (nimble) websocket >= 0.3.1
 
 
 ## Third party requirements
@@ -15,8 +15,6 @@ The requirements below are used within NimHA until they can be replaced with pur
 - curl (*Pushbullet*)
 - mosquitto (*nearly all modules*)
 - openssl (*ssl*)
-- python3 (*encrypting token for Xiaomi*)
-- [pycrypto](https://github.com/dlitz/pycrypto) (*encrypting token for Xiaomi*)
 
 
 ## External access requirements
@@ -67,12 +65,4 @@ Adjust the commands to your package manager.
 sudo pacman -S curl
 sudo pacman -S mosquitto
 sudo pacman -S openssl
-sudo pacman -S python3
-```
-
-The last package can be installed via pip or by yourself:
-```
-git clone https://github.com/dlitz/pycrypto.git
-python3 setup.py build
-python3 setup.py install
 ```
