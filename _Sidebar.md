@@ -18,10 +18,11 @@
   * [RSS feed](https://github.com/ThomasTJdev/nim_homeassistant/wiki/RSS-feed)
   * [SSL watch](https://github.com/ThomasTJdev/nim_homeassistant/wiki/SSL-certificates-watch)
   * [Xiaomi](https://github.com/ThomasTJdev/nim_homeassistant/wiki/Xiaomi)
-* Tutorials
+* Tutorials (helpers, etc.)
   * [Setup MJPEG stream](https://github.com/ThomasTJdev/nim_homeassistant/wiki/MJPEG-stream)
   * [Setup image stream](https://github.com/ThomasTJdev/nim_homeassistant/wiki/Setup-image-stream)
   * [Setup webserver image stream](https://github.com/ThomasTJdev/nim_homeassistant/wiki/Setup-webserver-image-stream)
+  * [Record video when alarm is ringing](https://github.com/ThomasTJdev/nim_homeassistant/wiki/Record-video-when-alarm-is-ringing)
   * [Expand storage to AWS S3](https://github.com/ThomasTJdev/nim_homeassistant/wiki/Expand-storage-to-AWS-S3)
 * Development
   * [New module](https://github.com/ThomasTJdev/nim_homeassistant/wiki/New-module)
