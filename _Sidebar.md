@@ -22,5 +22,6 @@
   * [Setup MJPEG stream](https://github.com/ThomasTJdev/nim_homeassistant/wiki/MJPEG-stream)
   * [Setup image stream](https://github.com/ThomasTJdev/nim_homeassistant/wiki/Setup-image-stream)
   * [Setup webserver image stream](https://github.com/ThomasTJdev/nim_homeassistant/wiki/Setup-webserver-image-stream)
+  * [Expand storage to AWS S3](https://github.com/ThomasTJdev/nim_homeassistant/wiki/Expand-storage-to-AWS-S3)
 * Development
   * [New module](https://github.com/ThomasTJdev/nim_homeassistant/wiki/New-module)
