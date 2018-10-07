@@ -10,7 +10,7 @@ The following guide shows how to mount a AWS S3 to the Raspberry Pi.
 
 Create bucket: nimha
 
-Create folder: pictures (this will be nimha/pictures)
+Create folder: media (this will be nimha/media)
 
 # Download packages
 
