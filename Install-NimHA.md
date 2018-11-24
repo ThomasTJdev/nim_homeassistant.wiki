@@ -23,6 +23,7 @@ When you are compiling NimHA, you have access to the following compile options. 
 - `-d:dev` = Run development/debug mode
 - `-d:devmailon` = Allow sending mails in dev mode
 - `-d:logoutput` = Enhanced logging
+- `-d:rpi` = Enable RPi
 - `-d:rc` = Recompile all modules. NimHA will **not** recompile modules without this if the modules exists. To recompile a single module use the options below.
 - `-d:rcwss` = Recompile Websocket
 - `-d:rccron` = Recompile Cron
