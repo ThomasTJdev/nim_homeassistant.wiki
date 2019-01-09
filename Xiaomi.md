@@ -5,6 +5,7 @@ Xiaomi IOT devices are supported. The following devices has been thoroughly test
 - [Gateway](https://www.lightinthebox.com/en/p/xiao-mi-multi-function-gateway-16-million-color-night-light-remote-control-connect-other-intelligent-devices_p5362296.html?prm=1.18.104.0)
 - [Door/window sensor](https://www.lightinthebox.com/en/p/xiao-mi-door-and-window-sensor-millet-intelligent-home-suite-household-door-and-window-alarm-used-with-multi-function-gateway_p5362299.html?prm=1.18.104.0)
 - [PIR sensor](https://www.lightinthebox.com/en/p/xaomi-aqara-human-body-sensor-infrared-detector-platform-infrared-detectorforhome_p6599215.html?prm=1.18.104.0)
+- [Temperature/humidity](https://www.lightinthebox.com/en/p/xiao-mi-temperature-humidity-sensors-real-time-monitoring-of-temperature-humidity-used-in-conjunction-with-the-gateway_p5362297.html?category_id=2565&prm=1.2.1.1)
 
 
 # Working with Xiaomi
