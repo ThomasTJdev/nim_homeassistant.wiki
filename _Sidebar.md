@@ -19,6 +19,7 @@
   * [SSL watch](https://github.com/ThomasTJdev/nim_homeassistant/wiki/SSL-certificates-watch)
   * [Xiaomi](https://github.com/ThomasTJdev/nim_homeassistant/wiki/Xiaomi)
 * Tutorials (helpers, etc.)
+  * [Develop new module](https://github.com/ThomasTJdev/nim_homeassistant/wiki/Develop-new-module)
   * [Setup MJPEG stream](https://github.com/ThomasTJdev/nim_homeassistant/wiki/MJPEG-stream)
   * [Setup image stream](https://github.com/ThomasTJdev/nim_homeassistant/wiki/Setup-image-stream)
   * [Setup webserver image stream](https://github.com/ThomasTJdev/nim_homeassistant/wiki/Setup-webserver-image-stream)
