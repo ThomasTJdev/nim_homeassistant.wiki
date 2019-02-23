@@ -13,7 +13,7 @@ Insert the data below. Adjust the paths and remove the comments.
 ```
 [Unit]
 Description=nimha
-After=network.target # Depending if you want the network to run first
+After=network-online.target # Depending if you want the network to run first
 Wants=mosquitto.service # Mosquitto MQTT broker needs to be up an running
 
 [Service]
