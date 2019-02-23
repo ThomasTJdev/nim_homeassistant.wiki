@@ -12,6 +12,7 @@
   * [Google Maps](https://github.com/ThomasTJdev/nim_homeassistant/wiki/Google-Maps)
   * [Mail](https://github.com/ThomasTJdev/nim_homeassistant/wiki/Mail)
   * [MQTT](https://github.com/ThomasTJdev/nim_homeassistant/wiki/MQTT)
+  * [OS commands](https://github.com/ThomasTJdev/nim_homeassistant/wiki/OS-commands)
   * [Owntracks](https://github.com/ThomasTJdev/nim_homeassistant/wiki/Owntracks)
   * [Pushbullet](https://github.com/ThomasTJdev/nim_homeassistant/wiki/Pushbullet)
   * [Raspberry Pi](https://github.com/ThomasTJdev/nim_homeassistant/wiki/Raspberry-Pi)
