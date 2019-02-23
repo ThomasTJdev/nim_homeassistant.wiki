@@ -71,29 +71,28 @@ fusermount /mnt/nimha
 
 # Create system service for auto mount
 ```
-mkdir ~/.config/systemd/user
-nano ~/.config/systemd/user/s3fs.service
+sudo nano /lib/systemd/system/nimhas3.service
 ```
 
 ## Adjust to your details and insert
 ```
 [Unit]
-Description=S3FS mounts
-Wants=network-online.target
+Description=nimhas3
 After=network-online.target
 
 [Service]
+User=pi
 Type=oneshot
 RemainAfterExit=yes
 ExecStart=/usr/bin/s3fs nimha /mnt/nimha -o umask=1000 -o passwd_file=/home/pi/nimha/.passwd-s3fs -o endpoint=eu-west-1 -o allow_other
 ExecStop=/bin/fusermount -u /mnt/nimha
 
 [Install]
-WantedBy=default.target
+WantedBy=multi-user.target
 ```
 
 ## Start on boot and start
 ```
-systemctl --user enable s3fs
-systemctl --user start s3fs
+systemctl enable nimhas3
+systemctl start nimhas3
 ```
