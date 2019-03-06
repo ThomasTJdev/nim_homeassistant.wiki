@@ -53,7 +53,23 @@ USB Camera-B4.09.24.1
 DWC OTG Controller
 ```
 
-## On/Off scripts
+There are 2 easy options for turning the USB on and off:
+1. Add the specific commands to the user in `visudo`
+2. Creating scripts and run them as `root`
+
+## Option 1: Allow normal user through `visudo`
+Access `visudo`:
+```
+sudo visudo
+```
+
+Append a line, and change the username to your user. The example below uses the standard RPi username, `pi`. You can add further options such as `/sbin/reboot`.
+```
+pi ALL= NOPASSWD: /usr/bin/tee /sys/bus/usb/drivers/usb/unbind, /usr/bin/tee /sys/bus/usb/drivers/usb/bind
+```
+
+
+## Option 2: On/Off scripts
 ```
 mkdir /home/pi/nimha/usbcontrol
 ```
@@ -78,23 +94,34 @@ chmod +x /home/pi/nimha/usbcontrol/usbon.sh
 sudo chown root:root /home/pi/nimha/usbcontrol/usbon.sh
 ```
 
-## service file
-When starting the main program (below) through systemctl, it can be tricky due to the need for root access to turn the USB on and off. Either edit `sudo visudo` or run the service file with systemctl with user as root (take care).
 
 # FFMPEG command
 
 The ffmpeg command needs to be adjusted to your input video, input audio and output folder.
 
-ffmpeg is called within Nim. Edit:
+Adjust the following paramaters:
 - /dev/video0
 - plughw:CameraB409241
 - /mnt/nimha/media/ (checkout the [S3 storage tutorial](https://github.com/ThomasTJdev/nim_homeassistant/wiki/Expand-storage-to-AWS-S3))
+
+ffmpeg command:
 ```nim
 ffmpeg = startProcess("ffmpeg -timelimit 900 -f video4linux2 -framerate 25 -video_size 640x480 -i /dev/video0 -f alsa -i plughw:CameraB409241,0 -ar 22050 -ab 64k -strict experimental -acodec aac -vcodec mpeg4 -vb 20M -y /mnt/nimha/media/" & filename & ".mp4", options = {poEvalCommand})
 ```
 
-# Nim program
-This helper program needs to executed on the RPi. You should make it is as a service and enable it on boot.
+# Start the camera
+You have 2 options. Option 1 is optimal, if the camera is attached to device running NimHA. Option 2 should be used, if the camera is connected to another device (e.g. a RPi in your garden).
+
+## Start ffmpeg within NimHA
+In Nimha access the menu **OS** from the sidebar. Add 3 templates:
+1. /home/pi/nimha/usbcontrol/usboff.sh
+2. /home/pi/nimha/usbcontrol/usbon.sh
+3. [you ffmpeg command from above]
+
+Now assign these OS-templates to your needs, e.g. within the Alarm page, where you run the `usboff.sh` when the alarm is disabled.
+
+## Nim program
+This helper program needs to executed on the RPi connected with the camera. You should make it is as a service and enable it on boot. When starting the program through systemctl, it can be tricky due to the need for root access to turn the USB on and off. Either edit `sudo visudo` [option 1] or run the service file with systemctl with user as root (take care!!) [option 2].
 
 ```nim
 import asyncdispatch
