@@ -96,3 +96,16 @@ WantedBy=multi-user.target
 systemctl enable nimhas3
 systemctl start nimhas3
 ```
+
+# Avoid startup conflicts
+If you are running NimHA through systemctl, it is important, that the S3 mounting is happening first. You need to add the S3 mount as prerequisite.
+
+Open:
+```
+sudo nano /lib/systemd/system/nimha.service
+```
+
+And change the "After" line to:
+```
+After=network-online.target nimhas3.service
+```
