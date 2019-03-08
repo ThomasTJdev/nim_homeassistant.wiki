@@ -8,7 +8,7 @@ Run:
 cd
 git clone https://github.com/ThomasTJdev/nim_homeassistant.git
 cd nim_homeassistant
-nim c nimha.nim
+nim c -r nimha.nim
 ```
 
 ## Compile options
