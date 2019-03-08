@@ -1,11 +1,5 @@
 NimHA can be installed in 2 ways - through Nimble or you can compile it.
 
-# Nimble
-Run:
-```
-nimble install nimha
-```
-
 # Compiling
 *Available compile options are shown below*
 
@@ -33,6 +27,11 @@ When you are compiling NimHA, you have access to the following compile options. 
 - `-d:rcxlistener` = Recompile Xiaomi listener
 
 
+# Nimble
+Run:
+```
+nimble install nimha
+```
 
 # Update config
 Your config file (`secret.cfg`) are located in the `config`-folder.
