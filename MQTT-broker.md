@@ -81,7 +81,7 @@ log_timestamp true
 
 include_dir /etc/mosquitto/conf.d
 
-password_file /etc/mosquitto/passwd   
+password_file /etc/mosquitto/passwd
 allow_anonymous false
 port 1883 localhost
 listener 8883
