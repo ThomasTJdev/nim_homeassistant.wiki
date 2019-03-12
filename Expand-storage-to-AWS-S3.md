@@ -18,6 +18,20 @@ Create folder: media (this will be nimha/media)
 sudo apt install s3fs
 ```
 
+## Raspberry Pi
+**[2019 March]** Current `s3fs` version available on Raspbian Stretch is `v1.81`. Installing with `apt install` can cause problems with the connection due to `gnucrypt`. This should be fixed in `v1.85`. It is therefore advised to compile `s3fs` from source.
+
+```
+sudo apt-get install build-essential git libfuse-dev libcurl4-openssl-dev libxml2-dev mime-support automake libtool
+sudo apt-get install pkg-config libssl-dev
+git clone https://github.com/s3fs-fuse/s3fs-fuse
+cd s3fs-fuse/
+./autogen.sh
+./configure --prefix=/usr --with-openssl
+make
+sudo make install
+```
+
 # Add key and secret
 
 ```
