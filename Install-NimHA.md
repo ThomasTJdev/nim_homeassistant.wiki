@@ -25,6 +25,7 @@ When you are compiling NimHA, you have access to the following compile options. 
 - `-d:rcgatewaywss` = Recompile Websocket gateway
 - `-d:rcgateway` = Recompile Main gateway
 - `-d:rcxlistener` = Recompile Xiaomi listener
+- `-d:systemInstall` = This will install NimHA on your system using e.g. /etc/nimha. Please see the section below for details.
 
 
 # Nimble
@@ -70,4 +71,15 @@ Run NimHA from file:
 Run NimHA after compile:
 ```
 nim c -r nimha.nim
+```
+
+# -d:systemInstall
+This will install NimHA on your system. This feature is still experimental. Either use the debian files or manually create and move the files to the specified folders:
+```
+/var/lib/nimha/mainmodules => Modules folder
+/etc/nimha/nimha.cfg       => Secret.cfg file
+/var/lib/nimha/db          => Database folder
+/var/run/nimha/tmp         => Tmp folder
+/var/run/nimha/nimblecache => Nimble cache folder
+/var/lib/nimha/public/js/script.js => JS file
 ```
