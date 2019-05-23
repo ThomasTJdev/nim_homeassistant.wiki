@@ -100,6 +100,17 @@ sudo systemctl start mosquitto
 ## Owntracks
 You need to open your firewall and/or forward you routers port to allow outside connections. This is required, if you are going to use Owntrack.
 
+## Test the MQTT
+
+### Listen
+```
+mosquitto_sub -d -t "#" -u USERNAME -P PASSWORD -h 192.168.1.160 -p 1883
+```
+
+### Send
+```
+mosquitto_pub -d -t TOPIC -m MESSAGE -u USERNAME -P PASSWORD -h 192.168.1.160 -p 1883
+```
 
 ## Extra (not relevant)
 
